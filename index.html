@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ibrahim El-khatib | IT Professionel</title>
+    <style>
+        /* Globale Stilarter */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a; /* Mørkeblå/grå tech-baggrund */
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* Header / Navigation */
+        header {
+            padding: 2rem 0;
+            border-bottom: 1px solid #1e293b;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+            color: #38bdf8; /* Flot lysblå accentfarve */
+        }
+
+        /* Hero Sektion */
+        .hero {
+            padding: 6rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: #94a3b8;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #7dd3fc;
+        }
+
+        /* Divider */
+        hr {
+            border: 0;
+            height: 1px;
+            background: #1e293b;
+            margin: 0;
+        }
+
+        /* Sektioner Generelt */
+        .section {
+            padding: 5rem 0;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: #38bdf8;
+            position: relative;
+        }
+
+        /* Om Mig Sektion */
+        .about-text {
+            font-size: 1.1rem;
+            color: #cbd5e1;
+            max-width: 800px;
+        }
+
+        /* Kompetencer Sektion */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-card {
+            background-color: #1e293b;
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid #334155;
+        }
+
+        .skill-card h3 {
+            margin-bottom: 0.5rem;
+            color: #f8fafc;
+        }
+
+        .skill-card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+        }
+
+        /* Kontakt Sektion */
+        .contact-links {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-link {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            transition: color 0.2s ease;
+        }
+
+        .contact-link:hover {
+            color: #38bdf8;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: #64748b;
+            font-size: 0.9rem;
+            border-top: 1px solid #1e293b;
+        }
+
+        /* Mobil-optimering */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .section { padding: 3.5rem 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">IEK</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Ibrahim El-khatib</h1>
+            <p>IT Professionel | Specialist i digitale løsninger og optimering</p>
+            <a href="#kontakt" class="btn">Kontakt mig</a>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Om mig</h2>
+            <div class="about-text">
+                <p>Velkommen til min personlige side. Jeg hedder Ibrahim, og jeg arbejder professionelt med IT. Jeg brænder for teknologi og motiveres af at finde solide, effektive tekniske løsninger.</p>
+                <br>
+                <p>[Her kan du indsætte et par linjer mere om din specifikke baggrund, f.eks. hvor mange års erfaring du har, eller hvad dit primære fokusområde er inden for IT-verdenen].</p>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Kompetencer & Fokusområder</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>[Kompetence 1]</h3>
+                    <p>F.eks. Netværk, Cloud-løsninger eller Serverstyring. Skriv en kort linje om, hvad du gør her.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>[Kompetence 2]</h3>
+                    <p>F.eks. IT-Support og fejlsøgning. Beskriv kort din erfaring med dette område.</p>
+                </div>
+                <div class="skill-card">
+                    <h3>[Kompetence 3]</h3>
+                    <p>F.eks. Cybersikkerhed eller Systemadministration. Hvad er din styrke her?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="section" id="kontakt">
+        <div class="container">
+            <h2 class="section-title">Lad os netværke</h2>
+            <div class="contact-links">
+                <a href="mailto:din-email@mail.com" class="contact-link">📧 din-email@mail.com</a>
+                <a href="https://linkedin.com/in/dit-navn" target="_blank" class="contact-link">💼 LinkedIn Profil</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Ibrahim El-khatib. Alle rettigheder forbeholdes.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
